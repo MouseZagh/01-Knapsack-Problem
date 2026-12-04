@@ -1,0 +1,27 @@
+
+=== Capacidade W = 6 ===
+A - Recursão ingênua: valor ótimo = 18; peso total = 6
+Itens escolhidos: Lanterna, Faca, Cantil, Mapa
+B - Top-down: valor ótimo = 18; peso total = 6
+Itens escolhidos: Lanterna, Faca, Cantil, Mapa
+C - Bottom-up: valor ótimo = 18; peso total = 6
+Itens escolhidos: Lanterna, Faca, Cantil, Mapa
+Validação: as três versões produziram o valor esperado.
+
+=== Capacidade W = 10 ===
+A - Recursão ingênua: valor ótimo = 28; peso total = 10
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa
+B - Top-down: valor ótimo = 28; peso total = 10
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa
+C - Bottom-up: valor ótimo = 28; peso total = 10
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa
+Validação: as três versões produziram o valor esperado.
+
+=== Capacidade W = 15 ===
+A - Recursão ingênua: valor ótimo = 37; peso total = 15
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa, Corda
+B - Top-down: valor ótimo = 37; peso total = 15
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa, Corda
+C - Bottom-up: valor ótimo = 37; peso total = 15
+Itens escolhidos: Lanterna, Barraca, Faca, Cantil, Mapa, Corda
+Validação: as três versões produziram o valor esperado.
