@@ -12,7 +12,5 @@ O estado F(i,c) representa o maior valor com os primeiros i itens e capacidade c
 
 Resultados esperados: W=6, valor 18; W=10, valor 28; W=15, valor 37. As três versões imprimem também os itens e o peso total e verificam os resultados com assert.
 
-Nota sobre o enunciado: na página 1, com apenas cinco itens, o exemplo indica valor 15 como ótimo, mas Lanterna + Barraca têm peso 6 e valor 16. Os testes obrigatórios da página 2 usam sete itens e foram mantidos exatamente como fornecidos.
-
 ## Testes adicionais
 Execute `python testes.py` para verificar as três versões por enumeração independente dos subconjuntos para capacidades de 0 a 18. São 57 verificações.
